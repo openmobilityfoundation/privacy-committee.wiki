@@ -1,5 +1,3 @@
-# Mobility Data Management State of Practice
-
 Below are a collection of policy and technical resources related to the handling and protection of MDS and other types of mobility data. They are provided here to aid cities in developing their own policies around data privacy, security, and transparency. 
 
 ## Privacy Principles and Policies
