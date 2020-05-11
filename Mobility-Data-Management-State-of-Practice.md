@@ -26,6 +26,8 @@ Methodologies and tools for ingesting, aggregating, and anonymizing mobility dat
 
 -   City of Louisville: [Open Data Publishing](https://github.com/louisvillemetro-innovation/dockless-open-data)
 
+-   City of Chicago: [How Chicago Protects Privacy in TNP and Taxi Open Data](http://dev.cityofchicago.org/open%20data/data%20portal/2019/04/12/tnp-taxi-privacy.html)
+
 -   SharedStreets: [Mobility Metrics](https://github.com/sharedstreets/mobility-metrics)
 
 ## Risk Assessment
@@ -48,7 +50,7 @@ Open / public mobility data sets, and information about approaches to anonymizat
 
 -   City of Kansas City, MO: [Microtransit (Scooter and Ebike) Trips](https://data.kcmo.org/Transportation/Microtransit-Scooter-and-Ebike-Trips/dy5n-ewk5) (binned and fuzzed)
 
--   City of Chicago: [Public Trip Dataset](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) (binned and fuzzed) / [How Chicago Protects Privacy in TNP and Taxi Open Data](http://dev.cityofchicago.org/open%20data/data%20portal/2019/04/12/tnp-taxi-privacy.html)
+-   City of Chicago: [Public Trip Dataset](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) (snapped to census tracts) 
 
 ## Data Visualization
 
