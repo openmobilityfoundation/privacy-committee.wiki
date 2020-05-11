@@ -24,7 +24,7 @@ Methodologies and tools for ingesting, aggregating, and anonymizing mobility dat
 
 -   City of Santa Monica: [MDS Provider Toolkit](https://github.com/CityofSantaMonica/mds-provider/tree/master/mds)
 
--   City of Louisville: [Open Data Publishing](https://github.com/louisvillemetro-innovation/dockless-open-data)
+-   City of Louisville: [Open Data Publishing Methodology](https://github.com/louisvillemetro-innovation/dockless-open-data)
 
 -   City of Chicago: [How Chicago Protects Privacy in TNP and Taxi Open Data](http://dev.cityofchicago.org/open%20data/data%20portal/2019/04/12/tnp-taxi-privacy.html)
 
@@ -42,15 +42,21 @@ Toolkits and resources for understanding and managing risk associated with mobil
 
 Open / public mobility data sets, and information about approaches to anonymization.
 
--   City of Louisville: [Public Trip Dataset](https://data.louisvilleky.gov/dataset/dockless-vehicles) (binned and fuzzed)
+**Binning, fuzzing**
 
--   City of Austin: [Public Trip Dataset](https://data.austintexas.gov/Transportation-and-Mobility/Shared-Micromobility-Vehicle-Trips/7d8e-dm7r) (snapped to census tracts)
+-   City of Louisville: [Public Trip Dataset](https://data.louisvilleky.gov/dataset/dockless-vehicles) (plus k-anonymity)
 
--   City of Minneapolis: [Motorized Foot Scooter Trips](http://opendata.minneapolismn.gov/datasets/motorized-foot-scooter-trips-2018#__sid=js2) (snapped to street segments)
+-   City of Kansas City, MO: [Microtransit (Scooter and Ebike) Trips](https://data.kcmo.org/Transportation/Microtransit-Scooter-and-Ebike-Trips/dy5n-ewk5) 
 
--   City of Kansas City, MO: [Microtransit (Scooter and Ebike) Trips](https://data.kcmo.org/Transportation/Microtransit-Scooter-and-Ebike-Trips/dy5n-ewk5) (binned and fuzzed)
+**Census tracts**
 
--   City of Chicago: [Public Trip Dataset](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) (snapped to census tracts) 
+-   City of Austin: [Public Trip Dataset](https://data.austintexas.gov/Transportation-and-Mobility/Shared-Micromobility-Vehicle-Trips/7d8e-dm7r) 
+
+-   City of Chicago: [Public Trip Dataset](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) 
+
+**Street segments**
+
+-   City of Minneapolis: [Motorized Foot Scooter Trips](http://opendata.minneapolismn.gov/datasets/motorized-foot-scooter-trips-2018#__sid=js2) 
 
 ## Data Visualization
 
