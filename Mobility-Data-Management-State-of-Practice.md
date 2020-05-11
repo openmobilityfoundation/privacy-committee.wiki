@@ -44,15 +44,15 @@ Open / public mobility data sets, and information about approaches to anonymizat
 
 **Binning, fuzzing**
 
--   City of Louisville: [Public Trip Dataset](https://data.louisvilleky.gov/dataset/dockless-vehicles) (plus k-anonymity)
+-   City of Louisville: [Dockless Vehicle Trips](https://data.louisvilleky.gov/dataset/dockless-vehicles) (plus k-anonymity)
 
 -   City of Kansas City, MO: [Microtransit (Scooter and Ebike) Trips](https://data.kcmo.org/Transportation/Microtransit-Scooter-and-Ebike-Trips/dy5n-ewk5) 
 
 **Census tracts**
 
--   City of Austin: [Public Trip Dataset](https://data.austintexas.gov/Transportation-and-Mobility/Shared-Micromobility-Vehicle-Trips/7d8e-dm7r) 
+-   City of Austin: [Shared Micromobility Vehicle Trips](https://data.austintexas.gov/Transportation-and-Mobility/Shared-Micromobility-Vehicle-Trips/7d8e-dm7r) 
 
--   City of Chicago: [Public Trip Dataset](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) 
+-   City of Chicago: [E-Scooter Trips](https://data.cityofchicago.org/Transportation/E-Scooter-Trips-2019-Pilot/2kfw-zvte) 
 
 **Street segments**
 
@@ -65,6 +65,8 @@ Public-facing mobility data visualization and reporting tools.
 -   City of Louisville: [Dockless Vehicle Origin & Destination Map](https://cdolabs-admin.carto.com/builder/f57ee92e-09c3-4efd-b7c0-3d561cc9e951/embed)
 
 -   City of Austin: [Micromobility Data Explorer](https://github.com/cityofaustin/atd-dockless-dataviz) / [Micromobility Program Reporting Dashboard](https://data.mobility.austin.gov/micromobility-data/)
+
+-   City of Kansas City, MO: [Scooter & E-Bike Heatmap](https://data.kcmo.org/Transportation/Scooter-E-Bike-Heatmap-end-trips-/44zy-nsnr) 
 
 ## Outreach and education
 
