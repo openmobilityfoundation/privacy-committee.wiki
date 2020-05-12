@@ -30,6 +30,8 @@ Methodologies and tools for ingesting, aggregating, and anonymizing mobility dat
 
 -   SharedStreets: [Mobility Metrics](https://github.com/sharedstreets/mobility-metrics)
 
+-   Stae: [Open Data Publisher](https://support.municipal.systems/hc/en-us/articles/360048160613-Publishing-MDS-Derived-Fuzzed-Trip-Data-as-Open-Data-while-Protecting-Rider-Privacy)
+
 ## Risk Assessment
 
 Toolkits and resources for understanding and managing risk associated with mobility data.
