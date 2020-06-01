@@ -50,6 +50,8 @@ Open / public mobility data sets, and information about approaches to anonymizat
 
 -   City of Kansas City, MO: [Microtransit (Scooter and Ebike) Trips](https://data.kcmo.org/Transportation/Microtransit-Scooter-and-Ebike-Trips/dy5n-ewk5) 
 
+- City of Calgary, Alberta: [Shared Mobility Pilot Trips](https://data.calgary.ca/browse?q=shared%20mobility%20pilot&sortBy=relevance)
+
 **Census tracts**
 
 -   City of Austin: [Shared Micromobility Vehicle Trips](https://data.austintexas.gov/Transportation-and-Mobility/Shared-Micromobility-Vehicle-Trips/7d8e-dm7r) 
