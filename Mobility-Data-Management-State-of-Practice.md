@@ -12,6 +12,8 @@ Policy documents related to the privacy implications of mobility data collection
 
 -   NACTO: [Guidelines for Managing Mobility Data](https://nacto.org/managingmobilitydata/)
 
+-   Mobility Data Collaborative: [Guidelines for Mobility Data Sharing Governance and Contracting](https://saemobilus.sae.org/content/MDC00001202004/)
+
 -   EU Joint Research Center: [Guidelines for public administrations on location privacy](https://joinup.ec.europa.eu/sites/default/files/news/attachment/jrc103110_1-dc246-d3.2_eulf_guideline_on_location_privacy_v1.00_final_-_pubsy.pdf)
 
 ## Data Processing, Aggregation, and Anonymization
