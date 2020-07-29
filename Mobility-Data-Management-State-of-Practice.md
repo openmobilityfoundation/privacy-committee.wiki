@@ -1,1 +1,1 @@
-See [new location here](https://github.com/openmobilityfoundation/privacy-committee/blob/main/mobility-data-state-of-practice.md).
+See [new location here](https://github.com/openmobilityfoundation/privacy-committee/blob/main/products/state-of-the-practice.md).
